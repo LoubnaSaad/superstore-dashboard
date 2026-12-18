@@ -1,163 +1,114 @@
-# Superstore Sales Dashboard
+![Northwind Sales Dashboard banner with key figures](assets/banner.svg)
 
-Power BI dashboard analyzing Superstore sales data (1996-1998) across multiple categories including beverages and dairy products, spanning countries like USA, Germany, and France.
+[![Dashboard tour](assets/btn-tour.svg)](#dashboard-tour) [![All pages](assets/btn-pages.svg)](#pages) [![Insights](assets/btn-insights.svg)](#insights) [![Open the report](assets/btn-open.svg)](#open-the-report)
 
-## 📊 Overview
-
-Interactive multi-page dashboard built with **Power BI** providing comprehensive business intelligence across shipping, sales, customers, employees, and inventory management.
-
-## 🎯 Key Features
-
-### Home Page
-Navigation hub to 6 analytical dashboards:
-- Main Dashboard
-- Timing Sales
-- Shipping & Supplier
-- Products & Categories
-- Customers
-- Employees
-
-### Main Dashboard
-- **Total Sales:** 1.35M
-- **Orders:** 830
-- **Avg Order Value:** 1.63K
-- **Net Profit:** 64.15K
-- **Sales by Country:** USA leads with 0.24M
-- **Net Profit by Category:** Beverages (67.12%)
-
-### Shipping & Supplier
-- **Avg Days to Ship:** 8 days
-- **Total Freight:** 64.94K
-- **Freight Cost/Unit:** 1.27
-- **Suppliers:** 29
-- **Lowest Ship Days:** USA (1 day), Venezuela (2 days)
-
-### Customers
-- **Retention Rate:** 96.70%
-- **Churn Rate:** 3.17%
-- **Total Customers:** 91 (88 repeat customers)
-- **Top Customer:** Horst Kloss (114.60K sales)
-- **Customer Lifetime Value:** 7.14M
-
-### Products & Categories
-- **High Demand:** 32 products
-- **Medium Demand:** 11 products
-- **Low Demand:** 43 products
-- **Top Product:** Côte de Blaye (15,077.17 sales)
-- Stock levels visualization by product
-
-### Timing Sales
-- **Sales Growth:** -4.2% (1997), -0.2% (1998)
-- Gross margin tracking by quarter
-- Quantity decline trend analysis over time
-
-### Employees
-- **Total Employees:** 9
-- **Average Age:** 37
-- **Top Performer:** Margaret Peacock (250.08K)
-- **Sales by Title:** Sales Representatives highest
-
-## 📸 Screenshots
-
-![Home](IMG-20251026-WA0106.jpg)  
-![Main Dashboard](IMG-20251026-WA0107.jpg)  
-![Shipping & Supplier](IMG-20251026-WA0109.jpg)  
-![Customers](IMG-20251026-WA0110.jpg)  
-![Products & Categories](IMG-20251026-WA0111.jpg)  
-![Timing Sales](IMG-20251026-WA0112.jpg)  
-![Employees](IMG-20251026-WA0113.jpg)
-
-## 🚀 Setup
-
-1. **Download the repository**
-   - Click the green "Code" button on GitHub
-   - Select "Download ZIP"
-   - Extract to your desired location
-
-2. **Open Power BI file**
-   - Navigate to the extracted folder
-   - Double-click the `.pbix` file to open with Power BI Desktop
-
-3. **Connect to data**
-   - Ensure `superstore.xlsx` is in the same directory
-   - If needed, update data source path in Power BI (Transform Data > Data Source Settings)
-
-4. **Refresh and explore**
-   - Click "Refresh" to load the data
-   - Navigate through the dashboard pages
-
-## 🛠️ Technologies
-
-- **Power BI Desktop** - Dashboard creation and visualization
-- **Data Source** - Excel-based Superstore dataset
-- **DAX** - Calculated measures and KPIs
-- **Power Query** - Data transformation
-
-## 📁 Project Structure
-
-```
-superstore-dashboard/
-├── dashboard.pbix           # Power BI dashboard file
-├── superstore.xlsx          # Superstore dataset
-├── README.md
-└── screenshots/
-    ├── home.png
-    ├── main-dashboard.png
-    ├── shipping.png
-    ├── customers.png
-    ├── products.png
-    ├── timing-sales.png
-    └── employees.png
-```
-
-## 📊 Data Model
-
-**Dataset Period:** 1996-1998
-
-**Key Entities:**
-- Sales transactions
-- Customers
-- Products & Categories (Beverages, Dairy, etc.)
-- Employees
-- Suppliers
-- Shipping records
-
-**Geographical Coverage:**
-- USA
-- Germany
-- France
-- Venezuela
-- Other international markets
-
-## 🎨 Design Features
-
-- Modern dark theme with blue/purple gradient
-- Interactive filters and slicers
-- Cross-page drill-through capabilities
-- Dynamic KPI cards with trend indicators
-- Geographical mapping
-- Custom tooltips
-- Icon-based navigation
-
-## 📈 Key Metrics
-
-- Sales performance and growth trends
-- Customer retention and churn analysis
-- Product demand classification
-- Employee performance tracking
-- Shipping efficiency metrics
-- Profit margins by category
-
-## 📄 License
-
-MIT License - Free to use and modify
-
-## 🤝 Contributing
-
-Contributions welcome! Please open an issue or submit a pull request on GitHub.
+**How are sales trending, who buys, what sells, who sells it, and how fast does it ship?** This Power BI report answers those five questions on the Northwind Traders database, with seven linked pages, slicers and tooltips.
 
 ---
 
-**Repository:** [LoubnaSaad/superstore-dashboard](https://github.com/LoubnaSaad/superstore-dashboard)
+## Dashboard tour
 
-**Note:** Download all files and ensure the Excel file is accessible before loading into Power BI.
+![Animated tour of the seven dashboard pages](assets/dashboard_tour.gif)
+
+## Navigation
+
+![Navigation map from the home page to the six report pages](assets/nav.svg)
+
+Every page has a back button and slicers for country, category, date, employee and supplier.
+
+## Main page, explained
+
+![Main dashboard page with numbered callouts](assets/annotated_main.png)
+
+| # | What it shows |
+|---|---|
+| 1 | Slicers (country/city, category, date) and navigation buttons |
+| 2 | KPI cards: orders, average order value, net profit, average discount |
+| 3 | Current-year sales, orders and quantity |
+| 4 | Sales by country (USA and Germany lead) |
+| 5 | Net profit by category |
+| 6 | Sales versus target |
+| 7 | Weekday vs. weekend and monthly sales |
+
+## Pages
+
+<details>
+<summary><b>Sales Timing</b>: growth, margin and sales over time (click to expand)</summary>
+
+Revenue, quantity and order growth by year, gross margin by quarter, and sales versus profit over time.
+
+![Sales timing page](assets/03_sales_timing.jpg)
+
+</details>
+
+<details>
+<summary><b>Customers</b>: retention, lifetime value and top customers (click to expand)</summary>
+
+Retention rate **96.70%**, customer lifetime value **7.14M**, average lifespan **480 days**, A/B/C customer classes and the top 10 customers.
+
+![Customers page](assets/04_customers.jpg)
+
+</details>
+
+<details>
+<summary><b>Employees</b>: sales per rep and per job title (click to expand)</summary>
+
+Sales per employee and per job title, with a monthly average per rep.
+
+![Employees page](assets/05_employees.jpg)
+
+</details>
+
+<details>
+<summary><b>Products & Categories</b>: demand, stock and top products (click to expand)</summary>
+
+86 products by demand level, a stock-level treemap, the top 5 products and sales by category.
+
+![Products and categories page](assets/06_products.jpg)
+
+</details>
+
+<details>
+<summary><b>Shipping & Suppliers</b>: delivery time and freight (click to expand)</summary>
+
+Average **8 days** to ship, freight **64.94K** (4.58% of revenue), 29 suppliers and orders by shipping-cost class.
+
+![Shipping and suppliers page](assets/07_shipping_suppliers.jpg)
+
+</details>
+
+## Insights
+
+![Bar chart of sales per employee](assets/employees.svg)
+
+![Customers by class and products by demand level](assets/insight_customers_products.png)
+
+- **Sales depend on three people:** half of all sales come from the top 3 employees
+- **Loyal customer base:** 96.70% retention, and 47% of customers are Class A
+- **Half the catalogue is low demand:** 43 of 86 products, a candidate for a stock and pricing review
+
+## Data model
+
+| Table | Content |
+|---|---|
+| `Orders`, `OrdersDetails` | Order headers and line items (price, quantity, discount) |
+| `Products`, `Categories`, `Suppliers` | Product catalogue and its suppliers |
+| `CS Data` | Customers |
+| `Employees` | Sales team (title, age) |
+| `shipdetails` | Shipping information |
+| `calender` | Date table for time intelligence |
+
+DAX measures cover sales and profit, growth and targets, customer retention and lifetime value, shipping and freight, and employee performance.
+
+## Next steps
+
+- Connect the report to the source database instead of a static import
+- Replace the custom visuals that need a license with native ones
+- Publish to Power BI Service with a scheduled refresh
+
+## Open the report
+
+1. Download `sales dashboard and kpis.pbix`
+2. Open it in **Power BI Desktop**
+
+**Author:** Loubna Saad · [GitHub](https://github.com/LoubnaSaad) · [LinkedIn](https://linkedin.com/in/loubna-saad-b9bba4279)
